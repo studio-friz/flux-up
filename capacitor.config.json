@@ -1,0 +1,25 @@
+{
+  "appId": "com.fluxup.app",
+  "appName": "Flux Up",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https",
+    "cleartext": true
+  },
+  "plugins": {
+    "SocialLogin": {
+      "google": {
+        "enabled": true
+      },
+      "facebook": {
+        "enabled": false
+      },
+      "apple": {
+        "enabled": false
+      },
+      "twitter": {
+        "enabled": false
+      }
+    }
+  }
+}
